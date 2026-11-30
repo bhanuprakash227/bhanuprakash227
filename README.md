@@ -112,6 +112,7 @@ An AI-powered mock interview application designed to help candidates practice te
 | Cloud | AWS and application deployment |
 ### 🤝 Collaboration
 I'm always interested in connecting with developers, data scientists, and technology enthusiasts. I welcome opportunities to collaborate on open-source contributions, Python applications, Machine Learning projects, and innovative software solutions.
+
 📩 **Let's connect:** [LinkedIn](https://www.linkedin.com/in/ravulabhanuprakash/) | [Email](mailto:bhanuprakashpatel381@gmail.com)
 ### ⚡ A Little Motivation
 <p align="center">
