@@ -92,19 +92,6 @@ An AI-powered mock interview application designed to help candidates practice te
 - User authentication.
 - Interactive interview experience.
 **Technologies:** React, TypeScript, Clerk, Gemini AI.
-### 📊 GitHub Statistics
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bhanuprakash227&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="165" alt="GitHub Stats"/>
-  <img src="https://nirzak-streak-stats.vercel.app/?user=bhanuprakash227&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak"/>
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhanuprakash227&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</p>
-### 🏆 Certifications & Learning
-- Data Science training at **ExcelR Solutions**.
-- Completed a **Government of India NASSCOM certification**.
-- Continuously learning Python, Statistics, Machine Learning, Deep Learning, and Data Analytics.
-- Practicing Data Structures & Algorithms and technical interview problem-solving.
 ### 🎯 Career Goals
 - Become a skilled Data Scientist and Machine Learning Engineer.
 - Develop production-ready AI and Machine Learning applications.
@@ -130,8 +117,4 @@ I'm always interested in connecting with developers, data scientists, and techno
 <p align="center">
   <b>"Great things are built one line of code at a time."</b><br/>
   💻 Keep Learning | 🚀 Keep Building | 🌱 Keep Growing
-</p>
-### 👀 Profile Visitors
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=bhanuprakash227&label=Profile%20Views&color=blue&style=for-the-badge" alt="Profile Views"/>
 </p>
